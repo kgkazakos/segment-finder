@@ -22,7 +22,7 @@ Most teams already have the data to segment their users — activity logs, plan 
 - **Explains every segment.** For each group it surfaces the distinctive features: which numeric signals run high or low, and which categories over-index, with the underlying numbers.
 - **Writes the profiles.** Optional LLM enrichment turns each characterisation into a neutral segment name, a grounded summary, characteristics, likely needs, and recommended next research steps.
 - **Reports separation honestly.** A silhouette score and a plain-language separation band ("well separated" → "overlapping") so you know when the structure is real and when it's thin.
-- **Stays model-agnostic.** Rule-based core needs zero API calls. LLM layer supports **Claude Opus, Gemini 3.1 Pro, and GPT-5.5** out of the box.
+- **Stays model-agnostic.** Rule-based core needs zero API calls. LLM layer supports **Claude Opus, Gemini 4 Argon, and GPT-5.5** out of the box.
 
 ## Install
 

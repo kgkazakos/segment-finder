@@ -4,7 +4,7 @@ persona narrative.
 Enrichment is ON BY DEFAULT and ships with three first-class backends:
 
     claude   -> anthropic/claude-opus-4-7
-    gemini   -> gemini/gemini-3.1-pro
+    gemini   -> gemini/gemini-4-argon
     gpt       -> openai/gpt-5.5
 
 The rule-based core (segmentation + profiling) never depends on any of this.
@@ -22,7 +22,7 @@ from .models import FeatureType, LLMProfile, Segment, SegmentationResult
 # Friendly alias -> LiteLLM/DSPy model string. Edit here to retarget a provider.
 BACKEND_MODELS: dict[str, str] = {
     "claude": "anthropic/claude-opus-4-7",
-    "gemini": "gemini/gemini-3.1-pro",
+    "gemini": "gemini/gemini-4-argon",
     "gpt": "openai/gpt-5.5",
 }
 DEFAULT_BACKEND = "claude"

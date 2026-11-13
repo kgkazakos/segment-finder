@@ -34,7 +34,7 @@ dependencies = [
 openai = ["dspy-ai>=2.5", "litellm>=1.40", "openai>=1.30"]
 anthropic = ["dspy-ai>=2.5", "litellm>=1.40", "anthropic>=0.39"]
 gemini = ["dspy-ai>=2.5", "litellm>=1.40", "google-generativeai>=0.8"]
-# "llm" turns on enrichment for ALL THREE backends (Claude Opus, Gemini 3.1 Pro, GPT-5.5).
+# "llm" turns on enrichment for ALL THREE backends (Claude Opus, Gemini 4 Argon, GPT-5.5).
 llm = [
     "dspy-ai>=2.5", "litellm>=1.40",
     "anthropic>=0.39", "openai>=1.30", "google-generativeai>=0.8",
